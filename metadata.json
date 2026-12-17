@@ -1,0 +1,8 @@
+{
+  "name": "WriteGenius AI",
+  "description": "Create Smarter. Write Faster. Grow Bigger. An AI-powered SaaS content creation platform with 40+ writing, SEO, marketing, social media, e-commerce, and creative tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
